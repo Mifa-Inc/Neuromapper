@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Inviter un proche</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1E6B6B}a:hover{color:#134848}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #F3F5F2; color: #1F2A2E; font-family: 'Atkinson Hyperlegible', sans-serif; display: flex; flex-direction: column; padding: 20px 20px; gap: 14px">
+<a href="Resultats.dc.html" style="font-size: 15px; font-weight: 700; min-height: 44px; display: flex; align-items: center">← Retour au profil</a>
+<h1 style="margin: 0; font-family: Lexend, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.25">Inviter un proche</h1>
+<p style="margin: 0; font-size: 15px; line-height: 1.45; color: #3A474C">Son regard complète le tien. Il ne verra pas tes réponses, et tu ne verras que la comparaison, dimension par dimension.</p>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 15px; font-weight: 700">1. Qui va répondre ?</span>
+<button style="min-height: 52px; border-radius: 12px; border: 2px solid #1E6B6B; background: #E3EFEC; color: #134848; font: inherit; font-size: 15px; font-weight: 700; text-align: left; padding: 8px 14px">Quelqu'un qui te connaît aujourd'hui</button>
+<button style="min-height: 52px; border-radius: 12px; border: 1px solid #B9C6C0; background: #FFFFFF; color: #1F2A2E; font: inherit; font-size: 15px; text-align: left; padding: 8px 14px">Quelqu'un qui t'a connu enfant (parent, frère ou sœur)</button>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 15px; font-weight: 700">2. Envoie-lui le lien</span>
+<div style="display: flex; gap: 8px">
+<button style="flex: 1; min-height: 48px; border-radius: 12px; border: 0; background: #1E6B6B; color: #FFFFFF; font: inherit; font-size: 15px; font-weight: 700">Partager le lien</button>
+<button style="flex: 1; min-height: 48px; border-radius: 12px; border: 2px solid #1E6B6B; background: #FFFFFF; color: #134848; font: inherit; font-size: 15px; font-weight: 700">Copier</button>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="code" style="font-size: 15px; font-weight: 700">3. Colle le code qu'il ou elle t'a renvoyé</label>
+<textarea id="code" rows="3" placeholder="Exemple : PN1-7Q4K-…" style="border-radius: 12px; border: 1px solid #B9C6C0; background: #FFFFFF; font: inherit; font-size: 15px; padding: 10px 12px; resize: none"></textarea>
+<button style="min-height: 48px; border-radius: 12px; border: 2px solid #1E6B6B; background: #FFFFFF; color: #134848; font: inherit; font-size: 15px; font-weight: 700">Comparer nos réponses</button>
+</div>
+
+<div style="flex-grow: 1"></div>
+<p style="margin: 0; font-size: 13px; line-height: 1.45; color: #4A585D">Rien ne passe par un serveur : le code contient ses réponses, compressées. Il ne fonctionne qu'ici, sur ton appareil.</p>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

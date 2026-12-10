@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Question, basse stimulation</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2B2B2B}a:hover{color:#000000}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #ECEBE7; color: #2B2B2B; font-family: 'Atkinson Hyperlegible', sans-serif; display: flex; flex-direction: column; padding: 22px 24px; gap: 20px">
+<div style="display: flex; align-items: center; justify-content: space-between; font-size: 16px">
+<a href="Main.dc.html" style="min-height: 44px; display: flex; align-items: center; text-decoration: underline">Retour</a>
+<span>24 / 150</span>
+<button style="min-height: 44px; padding: 0; border: 0; background: transparent; color: #2B2B2B; font: inherit; font-size: 16px; text-decoration: underline">Pause</button>
+</div>
+<span style="font-size: 16px">Ces 6 derniers mois :</span>
+<h1 style="margin: 0; font-weight: 400; font-size: 26px; line-height: 1.5">Je prépare mes repas de la semaine à l'avance.</h1>
+<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px">
+<legend style="position: absolute; width: 1px; height: 1px; overflow: hidden">Fréquence</legend>
+<sc-for list="{{options}}" as="o" hint-placeholder-count="5">
+<label style="display: flex; align-items: center; gap: 14px; min-height: 52px; font-size: 19px">
+<input type="radio" name="freq" checked="{{o.checked}}" onChange="{{o.pick}}" style="width: 24px; height: 24px; margin: 0; accent-color: #2B2B2B">
+<span>{{o.label}}</span>
+</label>
+</sc-for>
+</fieldset>
+<div style="flex-grow: 1"></div>
+<button style="min-height: 56px; border-radius: 8px; border: 2px solid #2B2B2B; background: #2B2B2B; color: #ECEBE7; font: inherit; font-size: 19px; font-weight: 700">Suivant</button>
+<div style="font-size: 15px">Besoin de parler ? <a href="tel:3114">3114</a></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { picked: 'Parfois' }; }
+  renderVals() {
+    const labels = ['Jamais', 'Rarement', 'Parfois', 'Souvent', 'Presque toujours'];
+    return {
+      options: labels.map((l) => ({ label: l, checked: this.state.picked === l, pick: () => this.setState({ picked: l }) }))
+    };
+  }
+}
+</script>
+</body>
+</html>
