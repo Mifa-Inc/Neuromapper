@@ -89,4 +89,4 @@ One A4 page, generated in the browser: dimension table (self vs informant), chil
 
 ## Secrecy rule
 
-The author will take the test. Exact questions, infrequency items, pairs and weights live in `vault/private.dat` and `site/items.dat`, both encoded. Do not decode them for him, or show their content, before he has taken the test.
+The author will take the test. Exact questions, infrequency items, pairs and weights live in `vault/private.dat` and `site/data.js`, both encoded. Do not decode them for him, or show their content, before he has taken the test.
