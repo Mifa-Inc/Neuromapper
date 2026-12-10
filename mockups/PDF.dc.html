@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>PDF pour le médecin</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#1E6B6B}a:hover{color:#134848}
+td,th{border-bottom:1px solid #C9D1CD;padding:5px 8px;text-align:left}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; background: #FFFFFF; color: #1F2A2E; font-family: 'Atkinson Hyperlegible', sans-serif; padding: 48px 64px; display: flex; flex-direction: column; gap: 12px; font-size: 13px; line-height: 1.45">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #1F2A2E; padding-bottom: 12px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h1 style="margin: 0; font-family: Lexend, sans-serif; font-weight: 600; font-size: 22px">Synthèse d'auto-évaluation — traits autistiques et TDAH</h1>
+<span style="color: #4A585D">Personne : [PRÉNOM] · Rempli le [DATE] · Proche : conjoint·e (actuel), parent (enfance)</span>
+</div>
+<span style="font-size: 12px; font-weight: 700; border: 1px solid #1F2A2E; border-radius: 6px; padding: 4px 8px; white-space: nowrap">EXEMPLE FICTIF</span>
+</div>
+<div style="background: #F3F5F2; border-radius: 8px; padding: 10px 14px">
+<strong>À l'attention du professionnel :</strong> outil d'auto-évaluation en ligne, non validé et non étalonné, sans valeur diagnostique. Items originaux inspirés du DSM-5-TR et d'échelles existantes ; niveaux en trois classes provisoires. Il prépare l'entretien, sans le remplacer.
+</div>
+
+<h2 style="margin: 4px 0 0; font-family: Lexend, sans-serif; font-weight: 600; font-size: 16px">Profil par dimension</h2>
+<table style="border-collapse: collapse; width: 100%">
+<thead><tr style="background: #F3F5F2"><th>Dimension</th><th>Auto-évaluation</th><th>Proche (actuel)</th><th>Concordance</th></tr></thead>
+<tbody>
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="10">
+<tr><td>{{r.dim}}</td><td>{{r.auto}}</td><td>{{r.proche}}</td><td>{{r.conc}}</td></tr>
+</sc-for>
+</tbody>
+</table>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h2 style="margin: 0; font-family: Lexend, sans-serif; font-weight: 600; font-size: 16px">Enfance (6–12 ans)</h2>
+<span>Signes attentionnels : rapportés par la personne et par le parent (concordants).</span>
+<span>Signes autistiques : quelques-uns, non confirmés par le parent.</span>
+<span>Traces écrites : bulletins scolaires mentionnés.</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h2 style="margin: 0; font-family: Lexend, sans-serif; font-weight: 600; font-size: 16px">Retentissement</h2>
+<span>Travail / études : assez important.</span>
+<span>Relations : faible.</span>
+<span>Vie quotidienne et finances : important.</span>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h2 style="margin: 0; font-family: Lexend, sans-serif; font-weight: 600; font-size: 16px">Fiabilité : modérée</h2>
+<span>Réponses improbables : dans la norme</span>
+<span>Cohérence entre items appariés : 1 écart sur 8</span>
+<span>Réponses extrêmes généralisées : non</span>
+<span>Rythme de réponse : 18 % de réponses très rapides</span>
+<span>Enfance « je ne sais pas » : 7 %</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h2 style="margin: 0; font-family: Lexend, sans-serif; font-weight: 600; font-size: 16px">Autres pistes signalées</h2>
+<span>Fatigue au réveil fréquente (sommeil à explorer).</span>
+<span>Pas d'épisode thymique rapporté.</span>
+<span>Début des difficultés : dès l'enfance.</span>
+</div>
+</div>
+
+<div style="flex-grow: 1"></div>
+<div style="border-top: 1px solid #C9D1CD; padding-top: 10px; font-size: 12px; color: #4A585D; display: flex; justify-content: space-between; gap: 16px">
+<span>Généré localement, aucune donnée transmise. Repères : HAS (2011) autisme adulte ; DSM-5-TR.</span>
+<span>Page 1 / 1</span>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const r = (dim, auto, proche, conc) => ({ dim, auto, proche, conc });
+    return {
+      rows: [
+        r('Réciprocité sociale', 'Intermédiaire', 'Faible', 'Écart : proche plus bas'),
+        r("Compréhension de l'implicite", 'Faible', 'Faible', 'Convergent'),
+        r('Routines et prévisibilité', 'Intermédiaire', 'Intermédiaire', 'Convergent'),
+        r('Intérêts intenses', 'Marqué', 'Marqué', 'Convergent'),
+        r('Sensorialité', 'Intermédiaire', 'Faible', 'Écart : proche plus bas'),
+        r('Attention et organisation', 'Marqué', 'Marqué', 'Convergent'),
+        r('Agitation', 'Intermédiaire', 'Intermédiaire', 'Convergent'),
+        r('Impulsivité', 'Intermédiaire', 'Marqué', 'Écart : proche plus haut'),
+        r('Gestion du temps', 'Marqué', 'Marqué', 'Convergent'),
+        r('Régulation émotionnelle', 'Intermédiaire', 'Intermédiaire', 'Convergent'),
+        r('Camouflage et épuisement social', 'Intermédiaire', '—', '—')
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
