@@ -23,7 +23,7 @@ Inspired by the cyberpunk idea of navigating complex networks (*Neuromancer*), N
 
 ## 🚀 Run it
 
-* **Online:** open the hosted page (link coming soon).
+* **Online:** https://mifa-inc.github.io/Neuromapper/ (once GitHub Pages is enabled).
 * **Locally:** open `site/index.html` in a recent browser (Firefox, Chrome, Edge, Safari 16.4+), or serve the folder: `python3 -m http.server -d site`.
 * **Tests:** `node --test tests/*.test.js` (scoring engine on synthetic profiles).
 
@@ -66,6 +66,10 @@ The project's author will take the test himself. Questions, infrequency items, c
 ## 🤝 Contributing
 
 See [`CONTRIBUTING.md`](CONTRIBUTING.md). Contributions touching questions or scoring must respect the spoiler rule and go through review.
+
+## 👤 Author
+
+Created by [Naw31](https://github.com/Naw31), built with Claude.
 
 ## 📜 License
 

@@ -19,7 +19,7 @@
 - [x] Doctor's PDF (generated in the browser)
 - [x] Automated accessibility check (axe-core, WCAG 2.2 AA) and mobile check
 - [ ] Manual accessibility check (screen reader, keyboard, zoom)
-- [ ] Hosting (GitHub Pages or other)
+- [x] Hosting: GitHub Pages workflow (`.github/workflows/pages.yml`)
 - [ ] 🧪 Owner takes the test "cold", then the secrecy rule lifts
 
 ## 🔭 Later
