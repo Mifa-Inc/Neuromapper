@@ -6,7 +6,7 @@ Thanks for your interest! A few rules specific to this project.
 
 The author will take the test himself. Don't post question text, infrequency items, pairs or weights in issues, pull requests, commits or comments. Describe problems by item id and category instead (for example "E_4: double question").
 
-If you want to take the test yourself someday, avoid decoding `site/items.dat` or `vault/private.dat` first.
+If you want to take the test yourself someday, avoid decoding `site/data.js` or `vault/private.dat` first.
 
 ## Language
 

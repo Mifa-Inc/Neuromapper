@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Neuromapper : un outil de réflexion pour explorer tes traits autistiques et TDAH. Pas un diagnostic. Tout reste sur ton appareil.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta name="theme-color" content="#F3F5F2">
+  <title>Neuromapper</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Ccircle cx='14' cy='14' r='12' fill='none' stroke='%231E6B6B' stroke-width='2'/%3E%3Cpath d='M14 6 L17 14 L14 22 L11 14 Z' fill='%231E6B6B'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" aria-live="polite">
+    <main class="screen"><p>Chargement…</p></main>
+  </div>
+  <noscript><main class="screen"><h1>Neuromapper a besoin de JavaScript.</h1><p>Tout se passe sur ton appareil : rien n'est envoyé sur internet.</p></main></noscript>
+  <div id="print" aria-hidden="true"></div>
+  <script src="strings.js"></script>
+  <script src="data.js"></script>
+  <script src="scoring.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -21,6 +21,14 @@ Inspired by the cyberpunk idea of navigating complex networks (*Neuromancer*), N
 
 ---
 
+## 🚀 Run it
+
+* **Online:** https://mifa-inc.github.io/Neuromapper/ (once GitHub Pages is enabled).
+* **Locally:** open `site/index.html` in a recent browser (Firefox, Chrome, Edge, Safari 16.4+), or serve the folder: `python3 -m http.server -d site`.
+* **Tests:** `node --test tests/*.test.js` (scoring engine on synthetic profiles).
+
+---
+
 ## ⚠️ Medical disclaimer
 
 > **Please read carefully before using or contributing to this project.**
@@ -35,7 +43,7 @@ Inspired by the cyberpunk idea of navigating complex networks (*Neuromancer*), N
 
 ## 🙈 Spoiler warning
 
-The project's author will take the test himself. Questions, infrequency items, consistency pairs and weights are stored **encoded** in `vault/private.dat` and `site/items.dat`. This is obfuscation, not encryption. Please don't decode or share them, and if you plan to take the test yourself, don't dig into them first: knowing the questions biases your own results.
+The project's author will take the test himself. Questions, infrequency items, consistency pairs and weights are stored **encoded** in `vault/private.dat` and `site/data.js`. This is obfuscation, not encryption. Please don't decode or share them, and if you plan to take the test yourself, don't dig into them first: knowing the questions biases your own results.
 
 ---
 
@@ -47,7 +55,8 @@ The project's author will take the test himself. Questions, infrequency items, c
 | `docs/RESEARCH.md` | Evidence base and key references |
 | `ROADMAP.md` | Milestones and next steps |
 | `mockups/` | UI mockups (dummy content) |
-| `site/` | The web app (in progress) and `items.dat`, the encoded question bank |
+| `site/` | The web app; `data.js` is the encoded question bank |
+| `tests/` | Scoring tests on synthetic, fictional profiles |
 | `vault/private.dat` | Encoded private sources (`python3 tools/vault.py unpack` restores them to the git-ignored `private/`) |
 | `tools/` | Encoding scripts |
 | `CLAUDE.md`, `.claude/agents/` | Instructions for AI-assisted development |
@@ -57,6 +66,10 @@ The project's author will take the test himself. Questions, infrequency items, c
 ## 🤝 Contributing
 
 See [`CONTRIBUTING.md`](CONTRIBUTING.md). Contributions touching questions or scoring must respect the spoiler rule and go through review.
+
+## 👤 Author
+
+Created by [Naw31](https://github.com/Naw31), built with Claude.
 
 ## 📜 License
 
